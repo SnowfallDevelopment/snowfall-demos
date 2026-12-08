@@ -1,0 +1,195 @@
+
+---
+---
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content="Snowfall Development builds professional websites and digital experiences." />
+    <title>Snowfall Development | Websites That Grow Businesses</title>
+  </head>
+
+  <body>
+    <header>
+      <a class="logo" href="/">SNOWFALL<span>.</span></a>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="nav-button">Let's Talk</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">WEB DESIGN · SEO · DIGITAL GROWTH</p>
+        <h1>Your business deserves a stronger <span>online presence.</span></h1>
+        <p class="intro">
+          We create polished websites and digital experiences
+          that help businesses attract better leads, build trust,
+          and grow.
+        </p>
+        <a href="#contact" class="button">Let's Build Something</a>
+      </section>
+
+      <section id="services">
+        <p class="eyebrow">WHAT WE DO</p>
+        <h2>More than just a website.</h2>
+        <div class="services">
+          <article>
+            <h3>Website Development</h3>
+            <p>Custom websites designed to make a lasting impression and turn visitors into customers.</p>
+          </article>
+          <article>
+            <h3>Search Engine Optimization</h3>
+            <p>Improve your visibility and help potential customers find your business online.</p>
+          </article>
+          <article>
+            <h3>Digital Advertising</h3>
+            <p>Reach potential customers through strategic digital advertising campaigns.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="about">
+        <p class="eyebrow">THE SNOWFALL APPROACH</p>
+        <h2>Built around your business.</h2>
+        <p>Every business is different. Your website should reflect what makes yours worth choosing.</p>
+      </section>
+
+      <section id="contact">
+        <p class="eyebrow">READY TO GET STARTED?</p>
+        <h2>Let's grow your online presence.</h2>
+        <a class="button" href="mailto:tyler@snowfalldevelopment.com">Contact Snowfall</a>
+      </section>
+    </main>
+
+    <footer>© 2026 Snowfall Development. All rights reserved.</footer>
+  </body>
+</html>
+
+<style>
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #18232e;
+    background: #fff;
+  }
+
+  header {
+    height: 82px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #edf0f2;
+  }
+
+  .logo {
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: #18232e;
+    text-decoration: none;
+    font-size: 20px;
+  }
+
+  .logo span { color: #7e9bb2; }
+
+  nav { display: flex; gap: 30px; align-items: center; }
+
+  nav a {
+    color: #344454;
+    text-decoration: none;
+    font-size: 13px;
+  }
+
+  .nav-button, .button {
+    background: #182b3c;
+    color: white;
+    padding: 14px 22px;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 13px;
+  }
+
+  .hero {
+    padding: 130px 10%;
+    background: #f3f6f8;
+    min-height: 530px;
+  }
+
+  .eyebrow {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #71879a;
+    font-weight: bold;
+  }
+
+  h1 {
+    max-width: 800px;
+    font-size: clamp(42px, 6vw, 72px);
+    line-height: 1.08;
+    letter-spacing: -3px;
+    margin: 25px 0;
+  }
+
+  h1 span { color: #7894aa; }
+
+  .intro {
+    max-width: 560px;
+    color: #64717d;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+  }
+
+  section:not(.hero) { padding: 95px 10%; }
+
+  h2 {
+    font-size: clamp(30px, 4vw, 44px);
+    letter-spacing: -1.5px;
+  }
+
+  .services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+  }
+
+  article {
+    padding: 28px;
+    border: 1px solid #e6eaed;
+  }
+
+  article p, #about > p:last-child {
+    color: #6b7782;
+    line-height: 1.8;
+    font-size: 14px;
+  }
+
+  #about { background: #f6f8f9; }
+
+  #contact { text-align: center; }
+
+  footer {
+    padding: 30px 10%;
+    background: #182b3c;
+    color: #c6d0d8;
+    font-size: 12px;
+  }
+
+  @media (max-width: 700px) {
+    header { padding: 0 5%; }
+    nav { gap: 12px; }
+    nav a { font-size: 11px; }
+    .hero { padding: 90px 7%; }
+    section:not(.hero) { padding: 70px 7%; }
+    .services { grid-template-columns: 1fr; }
+    h1 { letter-spacing: -2px; }
+  }
+</style>
+
