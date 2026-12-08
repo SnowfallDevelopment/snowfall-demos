@@ -1,0 +1,643 @@
+
+---
+const logo = "https://static.wixstatic.com/media/6d4f31_95a2b370c2514712865d7624316573ad~mv2.png";
+const lindaPhoto = "https://static.wixstatic.com/media/6d4f31_c9d9241ae2984d13a18faa1c07893a25~mv2.jpeg";
+const heroPhoto = "https://static.wixstatic.com/media/6d4f31_3a5a62b35b574a8aafb7e730bbd30141~mv2.jpeg";
+
+const transactions = [
+  {
+    name: "Rock Hill Self-Storage",
+    location: "Rock Hill, New York",
+    details: "17,400 rentable square feet · 109 units",
+    price: "$1.6M",
+    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    name: "Waretown Self-Storage Development",
+    location: "Waretown, New Jersey",
+    details: "Proposed 636 units · 79,025 NRSF",
+    price: "$1.65M",
+    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    name: "Egg Harbor Self-Storage Development",
+    location: "Egg Harbor City, New Jersey",
+    details: "9.01 acres · 763 proposed storage units",
+    price: "$1.05M",
+    image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=85"
+  }
+];
+
+const testimonials = [
+  {
+    text: "Linda provided patient guidance and expertise throughout my first self-storage facility purchase. Her knowledge and support made the process much easier.",
+    name: "Brian Pokorny",
+    company: "AA-1 Self Storage"
+  },
+  {
+    text: "Linda and the LC Realty team brought a professional approach to marketing the property, identifying a qualified buyer, and guiding the transaction through closing.",
+    name: "Dominick Paragano",
+    company: "Paragano Homes"
+  },
+  {
+    text: "Linda provided outstanding guidance throughout the acquisition process and helped make the purchase a smooth experience.",
+    name: "Vim Goyal",
+    company: "Omega Self Storage"
+  }
+];
+---
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="LC Realty provides specialized self-storage investment sales and advisory services. Connect with Linda Cinelli and an experienced commercial real estate team." />
+    <title>LC Realty | Self-Storage Investment Sales & Advisory</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="#home" class="brand" aria-label="LC Realty home">
+          <img src={logo} alt="LC Realty" />
+        </a>
+
+        <nav class="desktop-nav" aria-label="Main navigation">
+          <a href="#home" class="active">Home</a>
+          <a href="#about">About Us</a>
+          <a href="#services">Services</a>
+          <a href="#transactions">Past Transactions</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#contact" class="header-cta">Speak With Our Team <span>↗</span></a>
+
+        <details class="mobile-menu">
+          <summary aria-label="Open navigation menu"><span></span><span></span></summary>
+          <nav aria-label="Mobile navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#services">Services</a>
+            <a href="#transactions">Past Transactions</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </details>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-image"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <div class="eyebrow light"><span></span> SELF-STORAGE INVESTMENT SPECIALISTS</div>
+          <h1>Insight. Experience.<br /><em>Opportunity.</em></h1>
+          <p>
+            Specialized self-storage investment sales and advisory services
+            built around your goals, your property, and your next move.
+          </p>
+          <div class="hero-actions">
+            <a href="#transactions" class="button button-light">Explore Our Experience <span>↗</span></a>
+            <a href="#contact" class="text-link light-link">Speak With Linda <span>→</span></a>
+          </div>
+        </div>
+        <div class="hero-bottom">
+          <span>COMMERCIAL REAL ESTATE · SELF-STORAGE</span>
+          <span>ESTABLISHED 2003</span>
+        </div>
+      </section>
+
+      <section class="intro section-pad" id="about">
+        <div class="intro-label">
+          <div class="eyebrow"><span></span> ABOUT LC REALTY</div>
+          <p class="side-note">A specialized approach to self-storage real estate.</p>
+        </div>
+        <div class="intro-main">
+          <h2>Focused expertise.<br /><em>Personalized guidance.</em></h2>
+          <p class="intro-lead">
+            The self-storage market requires more than a traditional real
+            estate approach. It requires an understanding of the asset,
+            the market, and the investment behind every opportunity.
+          </p>
+          <p class="body-copy">
+            Founded in 2003 by Linda Cinelli, CCIM, LC Realty is a boutique
+            commercial real estate brokerage and advisory firm specializing
+            in self-storage properties. We work with private investors,
+            operators, and institutional clients to navigate acquisitions,
+            dispositions, and investment decisions with confidence.
+          </p>
+          <a href="#contact" class="underlined-link">Get to know LC Realty <span>→</span></a>
+        </div>
+      </section>
+
+      <section class="stats">
+        <div class="stats-inner">
+          <div class="stat">
+            <strong>2003</strong>
+            <span>Year Established</span>
+          </div>
+          <div class="stat">
+            <strong>28<span>+</span></strong>
+            <span>Years of Industry Expertise</span>
+          </div>
+          <div class="stat">
+            <strong>3</strong>
+            <span>Core Licensed Markets</span>
+          </div>
+          <div class="stat">
+            <strong>US</strong>
+            <span>Nationwide Network of Affiliates</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="services section-pad" id="services">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span></span> WHAT WE DO</div>
+            <h2>Real estate strategy<br /><em>with a specialized focus.</em></h2>
+          </div>
+          <p>
+            From evaluating an investment to navigating a transaction,
+            we bring focused market knowledge and hands-on support
+            to every stage of the process.
+          </p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-number">01 /</div>
+            <div class="service-icon">↗</div>
+            <h3>Investment Sales</h3>
+            <p>
+              Strategic marketing and representation for self-storage
+              owners looking to position and sell their properties.
+            </p>
+            <a href="#contact">Discuss a property <span>→</span></a>
+          </article>
+
+          <article class="service-card featured-service">
+            <div class="service-number">02 /</div>
+            <div class="service-icon">⌂</div>
+            <h3>Acquisitions</h3>
+            <p>
+              Guidance for investors and operators evaluating
+              self-storage opportunities and pursuing their next acquisition.
+            </p>
+            <a href="#contact">Explore opportunities <span>→</span></a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-number">03 /</div>
+            <div class="service-icon">◎</div>
+            <h3>Advisory Services</h3>
+            <p>
+              Experienced perspective to help property owners and
+              investors assess opportunities and make informed decisions.
+            </p>
+            <a href="#contact">Start a conversation <span>→</span></a>
+          </article>
+        </div>
+      </section>
+
+      <section class="expertise">
+        <div class="expertise-image"></div>
+        <div class="expertise-content">
+          <div class="eyebrow light"><span></span> THE LC REALTY DIFFERENCE</div>
+          <h2>A relationship-driven<br /><em>approach to every deal.</em></h2>
+          <p>
+            Every property has a story. Every investor has a strategy.
+            Our role is to understand both and help bring the right
+            opportunity and the right people together.
+          </p>
+          <div class="expertise-points">
+            <div><span>01</span><p><strong>Specialized Knowledge</strong><small>A dedicated focus on the self-storage sector.</small></p></div>
+            <div><span>02</span><p><strong>Market Relationships</strong><small>Connections with buyers, sellers, and operators.</small></p></div>
+            <div><span>03</span><p><strong>Personal Attention</strong><small>Hands-on guidance from first conversation through closing.</small></p></div>
+          </div>
+          <a href="#contact" class="button button-outline-light">Work With LC Realty <span>↗</span></a>
+        </div>
+      </section>
+
+      <section class="transactions section-pad" id="transactions">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span></span> OUR EXPERIENCE</div>
+            <h2>Selected transaction<br /><em>experience.</em></h2>
+          </div>
+          <p>
+            A look at the range of self-storage properties and
+            development opportunities represented by LC Realty.
+          </p>
+        </div>
+
+        <div class="transaction-grid">
+          {transactions.map((item, index) => (
+            <article class="transaction-card">
+              <div class="transaction-image">
+                <img src={item.image} alt="Commercial real estate property" loading="lazy" />
+                <span class="transaction-index">0{index + 1}</span>
+              </div>
+              <div class="transaction-info">
+                <span class="transaction-location">{item.location}</span>
+                <h3>{item.name}</h3>
+                <p>{item.details}</p>
+                <div class="transaction-bottom">
+                  <strong>{item.price}</strong>
+                  <span>Reported transaction value</span>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+        <p class="disclaimer">
+          Illustrative selection of past transaction and development experience.
+          Property imagery is representative and not necessarily the actual property.
+        </p>
+      </section>
+
+      <section class="founder section-pad">
+        <div class="founder-photo-wrap">
+          <div class="founder-photo">
+            <img src={lindaPhoto} alt="Linda Cinelli, Founder and Broker of LC Realty" loading="lazy" />
+          </div>
+          <div class="photo-caption">
+            <span>LEADERSHIP</span>
+            <strong>Linda Cinelli, CCIM</strong>
+          </div>
+        </div>
+        <div class="founder-content">
+          <div class="eyebrow"><span></span> FOUNDER & BROKER</div>
+          <h2>Experience that<br /><em>makes a difference.</em></h2>
+          <p class="founder-lead">
+            Built on relationships. Guided by experience. Focused on results.
+          </p>
+          <p>
+            Linda Cinelli founded LC Realty in 2003 with a commitment to
+            providing specialized real estate brokerage and advisory services.
+            With more than 28 years of industry experience, Linda brings
+            an in-depth understanding of the self-storage business and
+            a personal approach to every client relationship.
+          </p>
+          <p>
+            A licensed broker in New Jersey, New York, and Florida, Linda
+            works across key regional markets and through a network of
+            trusted affiliates nationwide.
+          </p>
+          <div class="founder-contact">
+            <a href="tel:+19083038661">(908) 303-8661</a>
+            <a href="mailto:linda@lcrealtyusa.com">linda@lcrealtyusa.com</a>
+          </div>
+          <a href="#contact" class="underlined-link">Connect with Linda <span>→</span></a>
+        </div>
+      </section>
+
+      <section class="testimonials" id="testimonials">
+        <div class="testimonial-heading">
+          <div class="eyebrow light"><span></span> CLIENT RELATIONSHIPS</div>
+          <h2>Trusted by the people<br /><em>behind the properties.</em></h2>
+          <p>
+            Long-term relationships are built through clear communication,
+            market knowledge, and commitment at every step.
+          </p>
+        </div>
+        <div class="testimonial-grid">
+          {testimonials.map((item) => (
+            <article class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p class="testimonial-text">{item.text}</p>
+              <div class="testimonial-person">
+                <span class="person-mark">{item.name.charAt(0)}</span>
+                <div><strong>{item.name}</strong><small>{item.company}</small></div>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section class="contact section-pad" id="contact">
+        <div class="contact-top">
+          <div>
+            <div class="eyebrow"><span></span> LET'S CONNECT</div>
+            <h2>Have a property<br />or opportunity in mind?</h2>
+          </div>
+          <p>
+            Whether you're considering a sale, exploring an acquisition,
+            or simply looking for a knowledgeable perspective, we'd
+            welcome the conversation.
+          </p>
+        </div>
+        <div class="contact-panel">
+          <div class="contact-panel-main">
+            <span>START A CONVERSATION</span>
+            <h3>Let's talk about<br /><em>what comes next.</em></h3>
+          </div>
+          <div class="contact-details">
+            <a href="tel:+19083038661"><small>CALL DIRECTLY</small><strong>(908) 303-8661</strong></a>
+            <a href="mailto:linda@lcrealtyusa.com"><small>EMAIL</small><strong>linda@lcrealtyusa.com</strong></a>
+            <a class="contact-button" href="mailto:linda@lcrealtyusa.com?subject=LC%20Realty%20Inquiry">Contact LC Realty <span>↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="newsletter">
+        <div>
+          <div class="eyebrow light"><span></span> STAY INFORMED</div>
+          <h2>Keep an eye on the market.</h2>
+          <p>Connect with LC Realty for updates on self-storage opportunities and industry news.</p>
+        </div>
+        <a href="mailto:linda@lcrealtyusa.com?subject=Self-Storage%20Listing%20Updates" class="button button-light">Request Listing Updates <span>↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <img src={logo} alt="LC Realty" />
+          <p>Self-Storage Investment Sales<br />& Advisory Services</p>
+        </div>
+        <div class="footer-column">
+          <span>EXPLORE</span>
+          <a href="#about">About Us</a>
+          <a href="#services">Services</a>
+          <a href="#transactions">Past Transactions</a>
+          <a href="#testimonials">Testimonials</a>
+        </div>
+        <div class="footer-column">
+          <span>GET IN TOUCH</span>
+          <a href="tel:+19083038661">(908) 303-8661</a>
+          <a href="mailto:linda@lcrealtyusa.com">linda@lcrealtyusa.com</a>
+          <a href="#contact">Contact LC Realty</a>
+        </div>
+        <div class="footer-column footer-location">
+          <span>OUR MARKETS</span>
+          <p>New York<br />New Jersey<br />Florida<br />Nationwide Affiliate Network</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 LC Realty. All rights reserved.</span>
+        <span>SELF-STORAGE INVESTMENT SALES & ADVISORY</span>
+        <a href="#home">BACK TO TOP ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<style>
+  :root {
+    --burgundy: #702b3e;
+    --burgundy-dark: #54202f;
+    --ink: #29282a;
+    --muted: #777477;
+    --cream: #f7f5f2;
+    --white: #fff;
+    --line: #e8e3df;
+    --serif: "Playfair Display", Georgia, serif;
+    --sans: "DM Sans", Arial, sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+  body { margin: 0; color: var(--ink); background: var(--white); font-family: var(--sans); font-size: 14px; line-height: 1.7; }
+  a { color: inherit; text-decoration: none; }
+  img { display: block; max-width: 100%; }
+  .section-pad { padding: 112px max(7.5vw, 30px); }
+  .site-header { height: 92px; background: #fff; position: relative; z-index: 20; border-bottom: 1px solid rgba(0,0,0,.06); }
+  .header-inner { max-width: 1440px; height: 100%; padding: 0 6.5%; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
+  .brand img { width: 158px; max-height: 65px; object-fit: contain; }
+  .desktop-nav { display: flex; align-items: center; gap: clamp(17px, 2.2vw, 34px); }
+  .desktop-nav a { font-size: 11px; font-weight: 600; letter-spacing: .035em; color: #4c494a; transition: color .2s; }
+  .desktop-nav a:hover, .desktop-nav a.active { color: var(--burgundy); }
+  .header-cta { background: var(--burgundy); color: white; padding: 13px 18px; font-size: 10px; letter-spacing: .06em; font-weight: 700; white-space: nowrap; transition: background .2s; }
+  .header-cta:hover { background: var(--burgundy-dark); }
+  .header-cta span, .button span { margin-left: 12px; }
+  .mobile-menu { display: none; }
+
+  .hero { min-height: 660px; height: min(760px, 76vw); position: relative; display: flex; align-items: center; overflow: hidden; background: #353034; color: #fff; }
+  .hero-image { position: absolute; inset: 0; background-image: url("https://static.wixstatic.com/media/6d4f31_3a5a62b35b574a8aafb7e730bbd30141~mv2.jpeg"); background-position: center 55%; background-size: cover; transform: scale(1.015); }
+  .hero-overlay { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(27,24,26,.88) 0%, rgba(35,28,31,.72) 48%, rgba(35,28,31,.18) 100%), linear-gradient(0deg, rgba(0,0,0,.25), transparent 30%); }
+  .hero-content { position: relative; z-index: 2; width: min(1200px, 100%); padding: 80px 8%; margin: 0 auto; }
+  .eyebrow { display: flex; align-items: center; gap: 11px; color: var(--burgundy); font-size: 10px; font-weight: 700; letter-spacing: .17em; line-height: 1.4; }
+  .eyebrow span { display: inline-block; width: 27px; height: 1px; background: currentColor; }
+  .eyebrow.light { color: #e6cbd2; }
+  .hero h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(52px, 6.2vw, 88px); line-height: 1.1; letter-spacing: -.035em; margin: 30px 0 23px; }
+  h1 em, h2 em, h3 em { color: #c99eaa; font-weight: 500; }
+  .hero-content > p { color: rgba(255,255,255,.82); max-width: 510px; font-size: 15px; line-height: 1.9; }
+  .hero-actions { display: flex; align-items: center; gap: 32px; margin-top: 38px; }
+  .button { display: inline-flex; align-items: center; justify-content: center; padding: 16px 22px; font-size: 10px; letter-spacing: .07em; font-weight: 700; transition: .2s; }
+  .button-light { background: #fff; color: var(--burgundy-dark); }
+  .button-light:hover { background: #eadde0; }
+  .text-link { font-size: 11px; font-weight: 600; letter-spacing: .04em; }
+  .text-link span { margin-left: 10px; }
+  .light-link { color: white; }
+  .hero-bottom { position: absolute; bottom: 0; left: 0; right: 0; z-index: 2; display: flex; justify-content: space-between; padding: 20px 8%; color: rgba(255,255,255,.7); font-size: 9px; letter-spacing: .14em; border-top: 1px solid rgba(255,255,255,.2); }
+
+  .intro { display: grid; grid-template-columns: .72fr 1.5fr; gap: 9%; max-width: 1440px; margin: auto; }
+  .side-note { max-width: 180px; margin-top: 28px; color: var(--muted); font-family: var(--serif); font-size: 17px; line-height: 1.55; }
+  h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(38px, 4.2vw, 58px); line-height: 1.17; letter-spacing: -.025em; margin: 23px 0; }
+  h2 em { color: var(--burgundy); }
+  .intro-lead { max-width: 680px; font-family: var(--serif); font-size: 21px; line-height: 1.55; color: #484346; }
+  .body-copy { max-width: 680px; color: var(--muted); line-height: 2; font-size: 13px; }
+  .underlined-link { display: inline-flex; gap: 24px; align-items: center; margin-top: 22px; padding-bottom: 8px; border-bottom: 1px solid var(--burgundy); color: var(--burgundy); font-size: 11px; font-weight: 700; letter-spacing: .04em; }
+  .underlined-link span { font-size: 16px; transition: transform .2s; }
+  .underlined-link:hover span { transform: translateX(5px); }
+
+  .stats { background: var(--burgundy); color: white; }
+  .stats-inner { max-width: 1250px; margin: auto; padding: 42px 6%; display: grid; grid-template-columns: repeat(4, 1fr); }
+  .stat { padding: 8px 28px; border-right: 1px solid rgba(255,255,255,.25); display: flex; flex-direction: column; gap: 6px; }
+  .stat:first-child { padding-left: 0; }
+  .stat:last-child { border: 0; }
+  .stat strong { font-family: var(--serif); font-size: 38px; line-height: 1.1; font-weight: 500; }
+  .stat strong span { color: #d7adb8; }
+  .stat > span { color: rgba(255,255,255,.76); font-size: 10px; letter-spacing: .04em; }
+
+  .services { background: var(--cream); }
+  .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 40px; max-width: 1250px; margin: 0 auto 55px; }
+  .section-heading h2 { margin-bottom: 0; }
+  .section-heading > p { max-width: 340px; color: var(--muted); font-size: 13px; line-height: 1.9; margin-bottom: 5px; }
+  .service-grid { max-width: 1250px; margin: auto; display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid #e5dfdc; }
+  .service-card { min-height: 330px; padding: 30px 32px 34px; position: relative; border-right: 1px solid #e5dfdc; display: flex; flex-direction: column; align-items: flex-start; }
+  .service-card:last-child { border: 0; }
+  .featured-service { background: var(--burgundy); color: white; }
+  .service-number { font-size: 10px; letter-spacing: .1em; color: #a49b9d; }
+  .featured-service .service-number { color: #e2c6ce; }
+  .service-icon { font-family: var(--serif); font-size: 36px; color: var(--burgundy); margin-top: 22px; }
+  .featured-service .service-icon { color: #e5c4ce; }
+  .service-card h3 { font-family: var(--serif); font-size: 25px; font-weight: 500; margin: 8px 0; }
+  .service-card p { color: var(--muted); font-size: 12px; line-height: 1.9; margin: 0 0 25px; }
+  .featured-service p { color: rgba(255,255,255,.75); }
+  .service-card > a { margin-top: auto; font-size: 10px; color: var(--burgundy); font-weight: 700; }
+  .featured-service > a { color: white; }
+  .service-card > a span { margin-left: 12px; }
+
+  .expertise { min-height: 650px; display: grid; grid-template-columns: 1fr 1fr; background: #292528; color: white; }
+  .expertise-image { background: url("https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85") center/cover; min-height: 650px; }
+  .expertise-content { padding: 85px clamp(40px, 7vw, 110px); align-self: center; }
+  .expertise-content h2 { font-size: clamp(38px, 4vw, 54px); }
+  .expertise-content > p { max-width: 480px; color: rgba(255,255,255,.68); font-size: 13px; line-height: 2; }
+  .expertise-points { margin: 35px 0; max-width: 490px; }
+  .expertise-points > div { display: flex; gap: 22px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,.15); }
+  .expertise-points > div > span { color: #c99eaa; font-size: 10px; }
+  .expertise-points p { margin: 0; display: flex; flex-direction: column; gap: 4px; }
+  .expertise-points strong { font-size: 12px; font-weight: 600; }
+  .expertise-points small { color: rgba(255,255,255,.6); font-size: 11px; }
+  .button-outline-light { border: 1px solid rgba(255,255,255,.55); color: white; }
+  .button-outline-light:hover { background: white; color: var(--burgundy); }
+
+  .transactions { max-width: 1440px; margin: auto; }
+  .transaction-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
+  .transaction-card { background: white; border: 1px solid var(--line); }
+  .transaction-image { height: 235px; overflow: hidden; position: relative; background: #ddd; }
+  .transaction-image img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
+  .transaction-card:hover .transaction-image img { transform: scale(1.04); }
+  .transaction-index { position: absolute; left: 18px; top: 18px; color: white; background: var(--burgundy); padding: 7px 11px; font-size: 10px; }
+  .transaction-info { padding: 25px 25px 22px; }
+  .transaction-location { color: var(--burgundy); font-size: 9px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+  .transaction-info h3 { font-family: var(--serif); font-weight: 500; font-size: 22px; line-height: 1.35; margin: 10px 0; }
+  .transaction-info > p { color: var(--muted); font-size: 11px; }
+  .transaction-bottom { display: flex; flex-direction: column; gap: 2px; margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--line); }
+  .transaction-bottom strong { font-family: var(--serif); font-size: 25px; font-weight: 500; color: var(--burgundy); }
+  .transaction-bottom span { color: #999; font-size: 9px; }
+  .disclaimer { margin: 20px 0 0; color: #969093; font-size: 10px; }
+
+  .founder { display: grid; grid-template-columns: .9fr 1.1fr; align-items: center; gap: 10%; background: var(--cream); }
+  .founder-photo-wrap { max-width: 440px; width: 100%; justify-self: center; }
+  .founder-photo { height: 520px; background: #e5dfdc; overflow: hidden; }
+  .founder-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+  .photo-caption { display: flex; justify-content: space-between; gap: 15px; padding: 15px 0; border-bottom: 1px solid #d9d1ce; }
+  .photo-caption span { color: var(--burgundy); font-size: 9px; letter-spacing: .13em; font-weight: 700; }
+  .photo-caption strong { font-family: var(--serif); font-weight: 500; font-size: 15px; }
+  .founder-content h2 { margin-top: 24px; }
+  .founder-lead { font-family: var(--serif); font-size: 20px; color: #51484b; }
+  .founder-content > p:not(.founder-lead) { color: var(--muted); font-size: 12px; line-height: 2; }
+  .founder-contact { display: flex; flex-wrap: wrap; gap: 25px; margin-top: 25px; }
+  .founder-contact a { color: var(--burgundy); font-size: 11px; font-weight: 700; }
+
+  .testimonials { padding: 100px max(7.5vw, 30px); background: #30292c; color: white; }
+  .testimonial-heading { text-align: center; max-width: 650px; margin: 0 auto 48px; }
+  .testimonial-heading .eyebrow { justify-content: center; }
+  .testimonial-heading h2 { margin: 22px 0 14px; }
+  .testimonial-heading > p { color: rgba(255,255,255,.65); font-size: 12px; }
+  .testimonial-grid { max-width: 1250px; margin: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .testimonial-card { background: #fff; color: var(--ink); padding: 30px 28px; display: flex; flex-direction: column; min-height: 270px; }
+  .stars { color: #b38a4d; letter-spacing: .15em; font-size: 13px; }
+  .testimonial-text { font-family: var(--serif); font-size: 16px; line-height: 1.65; color: #51494c; flex: 1; }
+  .testimonial-person { display: flex; align-items: center; gap: 12px; border-top: 1px solid var(--line); padding-top: 17px; }
+  .person-mark { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; background: #eee5e7; color: var(--burgundy); font-family: var(--serif); font-size: 17px; }
+  .testimonial-person div { display: flex; flex-direction: column; }
+  .testimonial-person strong { font-size: 10px; }
+  .testimonial-person small { color: #8a8385; font-size: 9px; }
+
+  .contact { max-width: 1440px; margin: auto; }
+  .contact-top { display: flex; align-items: end; justify-content: space-between; gap: 45px; margin-bottom: 45px; }
+  .contact-top h2 { margin-bottom: 0; }
+  .contact-top > p { max-width: 380px; color: var(--muted); font-size: 13px; line-height: 1.9; }
+  .contact-panel { background: var(--burgundy); color: white; padding: 55px 6%; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+  .contact-panel-main > span { font-size: 9px; letter-spacing: .15em; color: #e2c5cd; font-weight: 700; }
+  .contact-panel h3 { font-family: var(--serif); font-size: clamp(32px, 3.5vw, 46px); line-height: 1.2; font-weight: 500; margin: 15px 0 0; }
+  .contact-panel h3 em { color: #e4c3cd; }
+  .contact-details { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; align-items: center; }
+  .contact-details > a:not(.contact-button) { display: flex; flex-direction: column; gap: 5px; }
+  .contact-details small { color: #e1c1ca; font-size: 9px; letter-spacing: .1em; }
+  .contact-details strong { font-size: 12px; font-weight: 500; overflow-wrap: anywhere; }
+  .contact-button { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; padding: 15px 18px; background: white; color: var(--burgundy); font-size: 10px; font-weight: 700; }
+  .contact-button span { font-size: 16px; }
+
+  .newsletter { padding: 55px 8%; background: #f1ece9; display: flex; justify-content: space-between; align-items: center; gap: 35px; }
+  .newsletter .eyebrow { color: var(--burgundy); }
+  .newsletter h2 { font-size: 34px; margin: 12px 0 5px; }
+  .newsletter p { color: var(--muted); font-size: 12px; margin: 0; }
+  .newsletter .button { background: var(--burgundy); color: white; white-space: nowrap; }
+  .newsletter .button:hover { background: var(--burgundy-dark); }
+
+  .site-footer { background: #292528; color: white; padding: 65px 7.5% 0; }
+  .footer-main { max-width: 1300px; margin: auto; display: grid; grid-template-columns: 1.5fr 1fr 1.3fr 1fr; gap: 45px; padding-bottom: 55px; }
+  .footer-brand img { width: 145px; max-height: 65px; object-fit: contain; background: white; padding: 5px; }
+  .footer-brand p { color: rgba(255,255,255,.6); font-size: 11px; line-height: 1.8; }
+  .footer-column { display: flex; flex-direction: column; align-items: flex-start; gap: 11px; }
+  .footer-column > span { color: #d4adb8; font-size: 9px; font-weight: 700; letter-spacing: .15em; margin-bottom: 7px; }
+  .footer-column a, .footer-column p { color: rgba(255,255,255,.7); font-size: 11px; margin: 0; line-height: 1.9; }
+  .footer-column a:hover { color: white; }
+  .footer-bottom { max-width: 1300px; margin: auto; border-top: 1px solid rgba(255,255,255,.15); padding: 20px 0; display: flex; justify-content: space-between; gap: 20px; color: rgba(255,255,255,.45); font-size: 8px; letter-spacing: .08em; }
+
+  @media (max-width: 1050px) {
+    .desktop-nav { gap: 15px; }
+    .desktop-nav a { font-size: 10px; }
+    .header-cta { display: none; }
+    .section-pad { padding: 85px 6%; }
+    .expertise-content { padding: 65px 7%; }
+  }
+
+  @media (max-width: 760px) {
+    html { scroll-padding-top: 70px; }
+    .site-header { height: 76px; }
+    .header-inner { padding: 0 22px; }
+    .brand img { width: 135px; max-height: 55px; }
+    .desktop-nav { display: none; }
+    .mobile-menu { display: block; position: relative; }
+    .mobile-menu summary { list-style: none; width: 38px; height: 38px; display: flex; flex-direction: column; justify-content: center; gap: 6px; cursor: pointer; }
+    .mobile-menu summary::-webkit-details-marker { display: none; }
+    .mobile-menu summary span { width: 24px; height: 1px; background: var(--burgundy); display: block; }
+    .mobile-menu nav { position: absolute; top: 49px; right: -8px; width: 230px; background: white; box-shadow: 0 12px 35px rgba(0,0,0,.14); padding: 13px 20px; display: flex; flex-direction: column; }
+    .mobile-menu nav a { padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 12px; }
+    .mobile-menu nav a:last-child { border: 0; }
+    .hero { height: 680px; min-height: 600px; }
+    .hero-image { background-position: 58% center; }
+    .hero-overlay { background: linear-gradient(90deg, rgba(27,24,26,.86), rgba(35,28,31,.52)), linear-gradient(0deg, rgba(0,0,0,.25), transparent 35%); }
+    .hero-content { padding: 60px 26px; }
+    .hero h1 { font-size: clamp(48px, 12vw, 68px); }
+    .hero-content > p { font-size: 13px; max-width: 390px; }
+    .hero-actions { align-items: flex-start; flex-direction: column; gap: 22px; }
+    .hero-bottom { padding: 14px 25px; font-size: 7px; }
+    .section-pad { padding: 72px 25px; }
+    .intro { display: block; }
+    .side-note { max-width: 280px; margin: 16px 0 35px; }
+    h2 { font-size: 42px; }
+    .intro-lead { font-size: 19px; }
+    .stats-inner { grid-template-columns: 1fr 1fr; padding: 28px 25px; }
+    .stat { padding: 20px 12px; border-right: 1px solid rgba(255,255,255,.25); border-bottom: 1px solid rgba(255,255,255,.25); }
+    .stat:nth-child(2) { border-right: 0; }
+    .stat:nth-child(3), .stat:nth-child(4) { border-bottom: 0; }
+    .stat:first-child { padding-left: 12px; }
+    .stat strong { font-size: 33px; }
+    .section-heading { display: block; margin-bottom: 35px; }
+    .section-heading > p { margin-top: 22px; }
+    .service-grid { grid-template-columns: 1fr; }
+    .service-card { min-height: 280px; border-right: 0; border-bottom: 1px solid #e5dfdc; padding: 27px; }
+    .service-card:last-child { border-bottom: 0; }
+    .expertise { grid-template-columns: 1fr; }
+    .expertise-image { min-height: 300px; }
+    .expertise-content { padding: 65px 27px; }
+    .expertise-content h2 { font-size: 41px; }
+    .transaction-grid { grid-template-columns: 1fr; gap: 22px; }
+    .transaction-image { height: 230px; }
+    .founder { grid-template-columns: 1fr; gap: 45px; }
+    .founder-photo-wrap { max-width: 390px; }
+    .founder-photo { height: 440px; }
+    .founder-content h2 { font-size: 42px; }
+    .testimonials { padding: 75px 25px; }
+    .testimonial-grid { grid-template-columns: 1fr; }
+    .testimonial-card { min-height: 230px; }
+    .contact-top { display: block; }
+    .contact-top > p { margin-top: 25px; }
+    .contact-panel { grid-template-columns: 1fr; padding: 38px 25px; gap: 30px; }
+    .contact-details { grid-template-columns: 1fr; gap: 18px; }
+    .contact-button { grid-column: auto; }
+    .newsletter { padding: 45px 25px; flex-direction: column; align-items: flex-start; }
+    .newsletter h2 { font-size: 31px; }
+    .footer-main { grid-template-columns: 1fr 1fr; gap: 35px 20px; }
+    .footer-bottom { flex-direction: column; gap: 9px; }
+  }
+
+  @media (max-width: 390px) {
+    .hero h1 { font-size: 44px; }
+    .hero-bottom { font-size: 6px; }
+    .founder-contact { flex-direction: column; gap: 10px; }
+    .footer-main { grid-template-columns: 1fr 1fr; }
+  }
+</style>
