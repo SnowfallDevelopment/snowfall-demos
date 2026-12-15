@@ -1,0 +1,467 @@
+
+
+---
+const homes = [
+  {
+    image: "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1000&q=85",
+    area: "LEXINGTON, SC",
+    title: "A Place to Put Down Roots",
+    details: "Illustrative home · 3 Beds · 2 Baths",
+    type: "SAMPLE HOME",
+  },
+  {
+    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=85",
+    area: "IRMO, SC",
+    title: "Room for What Matters",
+    details: "Illustrative home · 4 Beds · 3 Baths",
+    type: "SAMPLE HOME",
+  },
+  {
+    image: "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1000&q=85",
+    area: "CHAPIN, SC",
+    title: "A Home for Every Chapter",
+    details: "Illustrative home · 3 Beds · 2 Baths",
+    type: "SAMPLE HOME",
+  },
+  {
+    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85",
+    area: "LEXINGTON, SC",
+    title: "Classic Comfort, Everyday Living",
+    details: "Illustrative home · 4 Beds · 2 Baths",
+    type: "SAMPLE HOME",
+  },
+  {
+    image: "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1000&q=85",
+    area: "LAKE MURRAY AREA",
+    title: "Space to Make Yourself at Home",
+    details: "Illustrative home · 3 Beds · 2 Baths",
+    type: "SAMPLE HOME",
+  },
+  {
+    image: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85",
+    area: "CHAPIN, SC",
+    title: "Your Next Neighborhood Awaits",
+    details: "Illustrative home · 4 Beds · 3 Baths",
+    type: "SAMPLE HOME",
+  },
+];
+---
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Explore homes and neighborhoods throughout Lexington, Irmo, Chapin, Lake Murray and the Midlands of South Carolina with Enoch Walters of Walters Realty." />
+    <meta name="theme-color" content="#102b4e" />
+    <title>Explore Homes | Walters Realty</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="/walters-realty/" aria-label="Walters Realty home">
+          <span class="brand-mark">W<span>R</span></span>
+          <span class="brand-name">
+            <strong>WALTERS REALTY</strong>
+            <small>MIDLANDS · SOUTH CAROLINA</small>
+          </span>
+        </a>
+
+        <nav class="desktop-nav">
+          <a href="/walters-realty/">Home</a>
+          <a class="active" href="/walters-realty/listings/">Listings</a>
+          <a href="/walters-realty/#about">Meet Enoch</a>
+          <a href="/walters-realty/#listings">Featured Homes</a>
+          <a href="/walters-realty/#areas">Areas We Serve</a>
+          <a href="/walters-realty/#contact">Contact</a>
+        </nav>
+
+        <a class="header-cta" href="/walters-realty/#contact">Let's Talk <span>↗</span></a>
+
+        <button class="mobile-menu" aria-label="Open navigation" onclick="document.querySelector('.mobile-nav')?.classList.toggle('open')">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+      <nav class="mobile-nav">
+        <a href="/walters-realty/">Home</a>
+        <a class="active" href="/walters-realty/listings/">Listings</a>
+        <a href="/walters-realty/#about">Meet Enoch</a>
+        <a href="/walters-realty/#listings">Featured Homes</a>
+        <a href="/walters-realty/#areas">Areas We Serve</a>
+        <a href="/walters-realty/#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="hero-content">
+          <div class="eyebrow light-eyebrow">
+            <span></span> FIND YOUR PLACE IN THE MIDLANDS
+          </div>
+
+          <h1>Explore homes.<br />Discover <em>community.</em></h1>
+
+          <p>
+            From welcoming neighborhoods to homes with room to grow,
+            find a place that feels right throughout the Midlands
+            of South Carolina.
+          </p>
+
+          <a class="btn btn-yellow" href="#homes">Explore the Homes <span>↓</span></a>
+
+          <div class="hero-location">
+            <span class="location-dot"></span>
+            Lexington · Irmo · Chapin · Lake Murray
+          </div>
+        </div>
+
+        <div class="hero-bottom">
+          <span>LOCAL KNOWLEDGE. PERSONAL SERVICE.</span>
+          <span class="hero-bottom-line"></span>
+          <span>WALTERS REALTY</span>
+        </div>
+      </section>
+
+      <section class="intro-strip">
+        <div class="intro-inner">
+          <div class="intro-label">MORE THAN FOUR WALLS</div>
+          <p>
+            It's not just about finding a house.
+            It's about finding <strong>where you belong.</strong>
+          </p>
+          <a href="/walters-realty/#about" class="text-link">Meet Enoch <span>→</span></a>
+        </div>
+      </section>
+
+      <section class="homes-section" id="homes">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span></span> FIND YOUR NEXT HOME</div>
+            <h2>Homes worth <em>coming home to.</em></h2>
+            <p>
+              Take a look around some of the home styles and communities
+              that make the Midlands a special place to call home.
+            </p>
+          </div>
+          <span class="home-count">01 — 06</span>
+        </div>
+
+        <div class="homes-grid">
+          {homes.map((home, index) => (
+            <article class="home-card">
+              <div class="home-image">
+                <img src={home.image} alt={`Illustrative residential home in ${home.area}`} loading="lazy" />
+                <span class="sample-label">{home.type}</span>
+              </div>
+              <div class="home-info">
+                <span class="home-area">{home.area}</span>
+                <h3>{home.title}</h3>
+                <p>{home.details}</p>
+                <a href="/walters-realty/#contact" class="home-link">
+                  Ask Enoch about homes like this <span>→</span>
+                </a>
+              </div>
+            </article>
+          ))}
+        </div>
+
+        <p class="disclaimer">
+          These photos and home descriptions are illustrative examples for this website concept.
+          They are not active listings or representations of available properties.
+        </p>
+      </section>
+
+      <section class="neighborhood-section">
+        <div class="neighborhood-grid">
+          <div class="neighborhood-copy">
+            <div class="eyebrow"><span></span> THE MIDLANDS FEELS LIKE HOME</div>
+            <h2>It's about finding<br />the right <em>neighborhood.</em></h2>
+            <p>
+              Maybe it's a quiet street, a welcoming community, a little
+              more room for the family, or being close to the places you
+              love. The right location makes all the difference.
+            </p>
+            <p>
+              Enoch can help you explore communities throughout the
+              Midlands and find the place that fits your next chapter.
+            </p>
+            <a href="/walters-realty/#areas" class="btn btn-navy">Explore Local Areas <span>→</span></a>
+          </div>
+
+          <div class="neighborhood-photo">
+            <img
+              src="https://images.unsplash.com/photo-1605146769289-440113cc3d00?auto=format&fit=crop&w=1200&q=85"
+              alt="Welcoming residential neighborhood with homes and mature trees"
+              loading="lazy"
+            />
+            <div class="photo-caption">
+              <span>YOUR NEXT CHAPTER STARTS HERE</span>
+              <strong>Find a place to belong.</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-banner">
+        <div class="eyebrow light-eyebrow"><span></span> LET'S MAKE YOUR NEXT MOVE</div>
+        <h2>Not sure where to start?<br /><em>Let's talk about it.</em></h2>
+        <p>
+          Whether you're ready to buy, thinking about selling, or simply
+          exploring your options, Enoch is here to help.
+        </p>
+        <a href="/walters-realty/#contact" class="btn btn-yellow">Connect with Enoch <span>→</span></a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-main">
+        <a class="brand footer-brand" href="/walters-realty/">
+          <span class="brand-mark">W<span>R</span></span>
+          <span class="brand-name">
+            <strong>WALTERS REALTY</strong>
+            <small>MIDLANDS · SOUTH CAROLINA</small>
+          </span>
+        </a>
+        <p>Helping you find your place in the Midlands of South Carolina.</p>
+        <a class="footer-top" href="#">Back to top ↑</a>
+      </div>
+      <div class="footer-bottom">
+        <span>© {new Date().getFullYear()} Walters Realty. All rights reserved.</span>
+        <span>Website concept by Snowfall Development</span>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<style>
+  :root {
+    --navy: #102b4e;
+    --navy-dark: #0b203b;
+    --navy-light: #183c65;
+    --yellow: #f3c644;
+    --yellow-dark: #e5b62f;
+    --cream: #f7f7f3;
+    --white: #ffffff;
+    --text: #253247;
+    --muted: #697586;
+    --border: #e5e8ed;
+    --font: "DM Sans", sans-serif;
+    --heading: "Manrope", sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 95px; }
+  body { margin: 0; color: var(--text); font-family: var(--font); font-size: 15px; line-height: 1.7; }
+  a { color: inherit; text-decoration: none; }
+  button { font: inherit; }
+  img { display: block; width: 100%; }
+  .eyebrow { display: flex; align-items: center; gap: 10px; color: var(--navy); font-size: 10px; font-weight: 800; letter-spacing: 2px; }
+  .eyebrow > span { width: 25px; height: 2px; background: var(--yellow); }
+  .light-eyebrow { color: rgba(255,255,255,.85); }
+  h1, h2, h3, p { margin-top: 0; }
+  h1, h2 { font-family: var(--heading); }
+  h1 em, h2 em { color: var(--yellow); font-style: normal; }
+  .section-pad { padding: 100px max(7%, calc((100% - 1200px) / 2)); }
+
+  .site-header {
+    height: 84px;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    box-shadow: 0 2px 18px rgba(15, 35, 60, .07);
+  }
+  .header-inner {
+    max-width: 1320px;
+    height: 100%;
+    padding: 0 5.5%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+  }
+  .brand { display: flex; align-items: center; gap: 11px; flex-shrink: 0; }
+  .brand-mark {
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    background: var(--navy);
+    color: white;
+    font-family: var(--heading);
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: -2px;
+  }
+  .brand-mark span { color: var(--yellow); }
+  .brand-name { display: flex; flex-direction: column; line-height: 1.25; }
+  .brand-name strong { color: var(--navy); font-family: var(--heading); font-size: 13px; letter-spacing: 1.2px; }
+  .brand-name small { margin-top: 4px; color: var(--muted); font-size: 8px; font-weight: 700; letter-spacing: 1.3px; }
+  .desktop-nav { display: flex; align-items: center; gap: 22px; }
+  .desktop-nav a { color: #344154; font-size: 12px; font-weight: 700; transition: color .2s; }
+  .desktop-nav a:hover, .desktop-nav a.active { color: var(--navy); }
+  .desktop-nav a.active { border-bottom: 2px solid var(--yellow); padding-bottom: 5px; }
+  .header-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 13px;
+    padding: 11px 17px;
+    background: var(--navy);
+    color: white;
+    font-size: 11px;
+    font-weight: 800;
+    transition: background .2s;
+    white-space: nowrap;
+  }
+  .header-cta:hover { background: var(--navy-light); }
+  .header-cta span { color: var(--yellow); font-size: 15px; }
+  .mobile-menu, .mobile-nav { display: none; }
+
+  .page-hero {
+    min-height: 475px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background:
+      linear-gradient(90deg, rgba(8,29,54,.94) 0%, rgba(8,29,54,.82) 48%, rgba(8,29,54,.35) 100%),
+      url("https://images.unsplash.com/photo-1600047509782-20d39509f26d?auto=format&fit=crop&w=2000&q=85") center 55% / cover;
+  }
+  .hero-content { position: relative; z-index: 2; max-width: 720px; padding: 78px 7%; color: white; }
+  .hero-content h1 { margin: 22px 0 17px; font-size: clamp(42px, 5.2vw, 65px); line-height: 1.08; letter-spacing: -2.5px; }
+  .hero-content p { max-width: 530px; margin-bottom: 25px; color: rgba(255,255,255,.82); font-size: 15px; line-height: 1.8; }
+  .hero-location { display: flex; align-items: center; gap: 10px; margin-top: 28px; color: rgba(255,255,255,.8); font-size: 11px; font-weight: 600; }
+  .location-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--yellow); }
+  .hero-bottom { position: absolute; bottom: 0; left: 7%; right: 7%; z-index: 2; height: 54px; display: flex; align-items: center; gap: 20px; color: rgba(255,255,255,.7); font-size: 9px; font-weight: 800; letter-spacing: 1.5px; }
+  .hero-bottom-line { flex: 1; height: 1px; background: rgba(255,255,255,.35); }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    padding: 14px 20px;
+    border: 0;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .2px;
+    transition: background .2s, transform .2s;
+    text-decoration: none;
+  }
+  .btn:hover { transform: translateY(-2px); text-decoration: none; }
+  .btn:visited { text-decoration: none; }
+  .btn-yellow { background: var(--yellow); color: var(--navy-dark); }
+  .btn-yellow:hover { background: var(--yellow-dark); color: var(--navy-dark); }
+  .btn-navy { background: var(--navy); color: white; }
+  .btn-navy:hover { background: var(--navy-light); color: white; }
+
+  .intro-strip { background: var(--cream); padding: 29px 7%; }
+  .intro-inner { max-width: 1200px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
+  .intro-label { color: var(--navy); font-size: 9px; font-weight: 800; letter-spacing: 1.7px; white-space: nowrap; }
+  .intro-inner p { margin: 0; color: var(--text); font-family: var(--heading); font-size: 17px; font-weight: 600; }
+  .intro-inner p strong { color: var(--navy); }
+  .text-link { color: var(--navy); font-size: 11px; font-weight: 800; white-space: nowrap; }
+  .text-link span { color: #b38a13; margin-left: 7px; }
+
+  .homes-section { padding: 100px 7% 90px; max-width: 1440px; margin: auto; }
+  .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 30px; margin-bottom: 38px; }
+  .section-heading h2 { margin: 13px 0 10px; color: var(--navy); font-size: clamp(30px, 3.6vw, 43px); line-height: 1.2; letter-spacing: -1.5px; }
+  .section-heading h2 em { color: #b38a13; }
+  .section-heading p { max-width: 580px; margin-bottom: 0; color: var(--muted); font-size: 13px; }
+  .home-count { color: #9aa3ae; font-family: var(--heading); font-size: 12px; font-weight: 800; letter-spacing: 1px; white-space: nowrap; }
+  .homes-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px 24px; }
+  .home-card { min-width: 0; background: white; border: 1px solid var(--border); transition: transform .25s, box-shadow .25s; }
+  .home-card:hover { transform: translateY(-4px); box-shadow: 0 14px 32px rgba(16,43,78,.1); }
+  .home-image { position: relative; height: 230px; overflow: hidden; background: var(--cream); }
+  .home-image img { height: 100%; object-fit: cover; transition: transform .4s; }
+  .home-card:hover .home-image img { transform: scale(1.04); }
+  .sample-label { position: absolute; top: 14px; left: 14px; padding: 6px 9px; background: var(--yellow); color: var(--navy-dark); font-size: 8px; font-weight: 800; letter-spacing: 1px; }
+  .home-info { padding: 20px 21px 22px; }
+  .home-area { color: #a17c16; font-size: 9px; font-weight: 800; letter-spacing: 1.5px; }
+  .home-info h3 { margin: 8px 0 5px; color: var(--navy); font-family: var(--heading); font-size: 18px; line-height: 1.35; }
+  .home-info p { margin: 0 0 18px; color: var(--muted); font-size: 11px; }
+  .home-link { display: flex; align-items: center; justify-content: space-between; padding-top: 13px; border-top: 1px solid var(--border); color: var(--navy); font-size: 10px; font-weight: 800; }
+  .home-link span { color: #a17c16; font-size: 16px; }
+  .disclaimer { max-width: 800px; margin: 25px auto 0; color: #8a929e; font-size: 10px; line-height: 1.6; text-align: center; }
+
+  .neighborhood-section { padding: 95px 7%; background: var(--cream); }
+  .neighborhood-grid { max-width: 1200px; margin: auto; display: grid; grid-template-columns: .9fr 1.1fr; align-items: center; gap: 65px; }
+  .neighborhood-copy h2 { margin: 17px 0; color: var(--navy); font-size: clamp(31px, 3.7vw, 44px); line-height: 1.2; letter-spacing: -1.5px; }
+  .neighborhood-copy h2 em { color: #b38a13; }
+  .neighborhood-copy p { color: var(--muted); font-size: 13px; line-height: 1.9; }
+  .neighborhood-copy .btn { margin-top: 12px; }
+  .neighborhood-photo { position: relative; min-height: 390px; }
+  .neighborhood-photo img { width: 100%; height: 390px; object-fit: cover; }
+  .photo-caption { position: absolute; bottom: 0; left: 0; padding: 20px 25px; background: var(--navy); color: white; display: flex; flex-direction: column; gap: 3px; }
+  .photo-caption span { color: var(--yellow); font-size: 8px; font-weight: 800; letter-spacing: 1.5px; }
+  .photo-caption strong { font-family: var(--heading); font-size: 17px; }
+
+  .contact-banner { padding: 85px 7%; text-align: center; color: white; background: var(--navy); }
+  .contact-banner .eyebrow { justify-content: center; }
+  .contact-banner h2 { margin: 18px 0 12px; font-size: clamp(32px, 4vw, 46px); line-height: 1.2; letter-spacing: -1.5px; }
+  .contact-banner p { max-width: 560px; margin: 0 auto 25px; color: rgba(255,255,255,.75); font-size: 13px; }
+
+  .footer { background: var(--navy-dark); color: white; }
+  .footer-main { max-width: 1200px; margin: auto; padding: 35px 7%; display: flex; align-items: center; justify-content: space-between; gap: 25px; }
+  .footer-brand .brand-name strong { color: white; }
+  .footer-brand .brand-name small { color: rgba(255,255,255,.55); }
+  .footer-brand .brand-mark { background: white; color: var(--navy); }
+  .footer-main p { margin: 0; color: rgba(255,255,255,.65); font-size: 11px; }
+  .footer-top { color: var(--yellow); font-size: 10px; font-weight: 800; }
+  .footer-bottom { padding: 17px 7%; border-top: 1px solid rgba(255,255,255,.12); display: flex; justify-content: space-between; gap: 20px; color: rgba(255,255,255,.5); font-size: 9px; }
+
+  @media (max-width: 1100px) {
+    .desktop-nav { gap: 13px; }
+    .desktop-nav a { font-size: 10px; }
+    .header-inner { gap: 15px; }
+    .brand-name strong { font-size: 11px; }
+    .brand-name small { font-size: 7px; }
+    .header-cta { padding: 10px 12px; }
+  }
+
+  @media (max-width: 850px) {
+    .site-header { height: 76px; }
+    .header-inner { padding: 0 5%; }
+    .desktop-nav, .header-inner > .header-cta { display: none; }
+    .mobile-menu { width: 42px; height: 42px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 5px; border: 0; background: var(--navy); cursor: pointer; }
+    .mobile-menu span { width: 19px; height: 2px; background: white; }
+    .mobile-nav { padding: 8px 5% 18px; background: white; box-shadow: 0 12px 18px rgba(15,35,60,.08); }
+    .mobile-nav.open { display: flex; flex-direction: column; }
+    .mobile-nav a { padding: 10px 0; border-bottom: 1px solid var(--border); color: var(--navy); font-size: 12px; font-weight: 700; }
+    .mobile-nav a.active { color: #a17c16; }
+    .intro-inner { flex-wrap: wrap; gap: 12px 20px; }
+    .intro-inner p { flex: 1 1 100%; order: 2; }
+    .intro-label { order: 1; }
+    .text-link { order: 3; }
+    .homes-grid { grid-template-columns: repeat(2, 1fr); }
+    .neighborhood-grid { gap: 35px; }
+  }
+
+  @media (max-width: 600px) {
+    .hero-content { padding: 65px 7% 90px; }
+    .hero-content h1 { font-size: 43px; }
+    .hero-content p { font-size: 13px; }
+    .hero-bottom { left: 7%; right: 7%; font-size: 7px; gap: 10px; }
+    .intro-strip { padding: 25px 7%; }
+    .intro-inner p { font-size: 15px; }
+    .homes-section { padding: 65px 6%; }
+    .section-heading { align-items: start; }
+    .section-heading h2 { font-size: 31px; }
+    .section-heading p { font-size: 12px; }
+    .home-count { display: none; }
+    .homes-grid { grid-template-columns: 1fr; gap: 22px; }
+    .home-image { height: 235px; }
+    .neighborhood-section { padding: 65px 6%; }
+    .neighborhood-grid { grid-template-columns: 1fr; gap: 30px; }
+    .neighborhood-photo, .neighborhood-photo img { min-height: 270px; height: 270px; }
+    .contact-banner { padding: 65px 7%; }
+    .footer-main { align-items: flex-start; flex-direction: column; padding: 30px 7%; }
+    .footer-bottom { flex-direction: column; gap: 5px; }
+  }
+</style>
