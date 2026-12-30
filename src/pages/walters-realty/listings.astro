@@ -73,14 +73,14 @@ const homes = [
 
         <nav class="desktop-nav">
           <a href="/walters-realty/">Home</a>
-          <a class="active" href="/walters-realty/listings/">Listings</a>
-          <a href="/walters-realty/#about">Meet Enoch</a>
-          <a href="/walters-realty/#listings">Featured Homes</a>
-          <a href="/walters-realty/#areas">Areas We Serve</a>
-          <a href="/walters-realty/#contact">Contact</a>
+          <a href="/walters-realty/listings/">Listings</a>
+          <a href="/walters-realty/meet-enoch/">Meet Enoch</a>
+          <a href="/walters-realty/featured-homes/">Featured Homes</a>
+          <a href="/walters-realty/areas/">Areas We Serve</a>
+          <a href="/walters-realty/contact/">Contact</a>
         </nav>
 
-        <a class="header-cta" href="/walters-realty/#contact">Let's Talk <span>↗</span></a>
+        <a class="header-cta" href="/walters-realty/contact/">Let's Talk <span>↗</span></a>
 
         <button class="mobile-menu" aria-label="Open navigation" onclick="document.querySelector('.mobile-nav')?.classList.toggle('open')">
           <span></span><span></span><span></span>
@@ -89,11 +89,11 @@ const homes = [
 
       <nav class="mobile-nav">
         <a href="/walters-realty/">Home</a>
-        <a class="active" href="/walters-realty/listings/">Listings</a>
-        <a href="/walters-realty/#about">Meet Enoch</a>
-        <a href="/walters-realty/#listings">Featured Homes</a>
-        <a href="/walters-realty/#areas">Areas We Serve</a>
-        <a href="/walters-realty/#contact">Contact</a>
+        <a href="/walters-realty/listings/">Listings</a>
+        <a href="/walters-realty/meet-enoch/">Meet Enoch</a>
+        <a href="/walters-realty/featured-homes/">Featured Homes</a>
+        <a href="/walters-realty/areas/">Areas We Serve</a>
+        <a href="/walters-realty/contact/">Contact</a>
       </nav>
     </header>
 
@@ -268,6 +268,7 @@ const homes = [
   h1 em, h2 em { color: var(--yellow); font-style: normal; }
   .section-pad { padding: 100px max(7%, calc((100% - 1200px) / 2)); }
 
+  /* Homepage master header */
   .site-header {
     height: 84px;
     background: white;
@@ -276,6 +277,7 @@ const homes = [
     z-index: 50;
     box-shadow: 0 2px 18px rgba(15, 35, 60, .07);
   }
+
   .header-inner {
     max-width: 1320px;
     height: 100%;
@@ -284,43 +286,48 @@ const homes = [
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 25px;
+    gap: 30px;
   }
+
   .brand { display: flex; align-items: center; gap: 11px; flex-shrink: 0; }
+
   .brand-mark {
     width: 43px;
     height: 43px;
     display: grid;
     place-items: center;
+    position: relative;
     background: var(--navy);
     color: white;
-    font-family: var(--heading);
-    font-size: 19px;
-    font-weight: 800;
-    letter-spacing: -2px;
+    font: 800 20px var(--heading);
+    letter-spacing: -3px;
+    border-radius: 4px;
+    padding-right: 3px;
   }
+
   .brand-mark span { color: var(--yellow); }
-  .brand-name { display: flex; flex-direction: column; line-height: 1.25; }
-  .brand-name strong { color: var(--navy); font-family: var(--heading); font-size: 13px; letter-spacing: 1.2px; }
-  .brand-name small { margin-top: 4px; color: var(--muted); font-size: 8px; font-weight: 700; letter-spacing: 1.3px; }
-  .desktop-nav { display: flex; align-items: center; gap: 22px; }
-  .desktop-nav a { color: #344154; font-size: 12px; font-weight: 700; transition: color .2s; }
-  .desktop-nav a:hover, .desktop-nav a.active { color: var(--navy); }
-  .desktop-nav a.active { border-bottom: 2px solid var(--yellow); padding-bottom: 5px; }
+
+  .brand-name { display: flex; flex-direction: column; line-height: 1.35; }
+  .brand-name strong { color: var(--navy); font: 800 14px var(--heading); letter-spacing: 1.3px; }
+  .brand-name small { color: #788494; font-size: 8px; font-weight: 700; letter-spacing: 1.5px; margin-top: 3px; }
+
+  .desktop-nav { display: flex; align-items: center; gap: clamp(16px, 2.4vw, 34px); }
+  .desktop-nav a { font-size: 12px; font-weight: 700; color: #35445a; transition: color .2s; }
+  .desktop-nav a:hover { color: #b18a18; }
+
   .header-cta {
-    display: inline-flex;
-    align-items: center;
-    gap: 13px;
-    padding: 11px 17px;
-    background: var(--navy);
-    color: white;
-    font-size: 11px;
+    background: var(--yellow);
+    color: var(--navy);
+    padding: 12px 19px;
+    border-radius: 3px;
+    font-size: 12px;
     font-weight: 800;
-    transition: background .2s;
     white-space: nowrap;
+    transition: background .2s;
   }
-  .header-cta:hover { background: var(--navy-light); }
-  .header-cta span { color: var(--yellow); font-size: 15px; }
+
+  .header-cta:hover { background: var(--yellow-dark); }
+  .header-cta span { margin-left: 9px; }
   .mobile-menu, .mobile-nav { display: none; }
 
   .page-hero {
@@ -416,25 +423,26 @@ const homes = [
   .footer-top { color: var(--yellow); font-size: 10px; font-weight: 800; }
   .footer-bottom { padding: 17px 7%; border-top: 1px solid rgba(255,255,255,.12); display: flex; justify-content: space-between; gap: 20px; color: rgba(255,255,255,.5); font-size: 9px; }
 
-  @media (max-width: 1100px) {
-    .desktop-nav { gap: 13px; }
+  /* Homepage master responsive header */
+  @media (max-width: 1000px) {
+    .desktop-nav { gap: 15px; }
     .desktop-nav a { font-size: 10px; }
-    .header-inner { gap: 15px; }
-    .brand-name strong { font-size: 11px; }
-    .brand-name small { font-size: 7px; }
-    .header-cta { padding: 10px 12px; }
+    .header-inner { padding: 0 4%; }
+  }
+
+  @media (max-width: 760px) {
+    .site-header { height: 72px; }
+    .header-inner { padding: 0 5%; }
+    .desktop-nav, .header-cta { display: none; }
+    .brand-mark { width: 39px; height: 39px; }
+    .mobile-menu { display: flex; flex-direction: column; gap: 5px; background: none; border: 0; padding: 10px 3px; cursor: pointer; }
+    .mobile-menu span { display: block; width: 24px; height: 2px; background: var(--navy); }
+    .mobile-nav { position: absolute; top: 72px; left: 0; right: 0; background: white; padding: 12px 6% 20px; box-shadow: 0 12px 18px rgba(0,0,0,.08); }
+    .mobile-nav.open { display: flex; flex-direction: column; }
+    .mobile-nav a { padding: 11px 0; border-bottom: 1px solid var(--border); color: var(--navy); font-size: 13px; font-weight: 700; }
   }
 
   @media (max-width: 850px) {
-    .site-header { height: 76px; }
-    .header-inner { padding: 0 5%; }
-    .desktop-nav, .header-inner > .header-cta { display: none; }
-    .mobile-menu { width: 42px; height: 42px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 5px; border: 0; background: var(--navy); cursor: pointer; }
-    .mobile-menu span { width: 19px; height: 2px; background: white; }
-    .mobile-nav { padding: 8px 5% 18px; background: white; box-shadow: 0 12px 18px rgba(15,35,60,.08); }
-    .mobile-nav.open { display: flex; flex-direction: column; }
-    .mobile-nav a { padding: 10px 0; border-bottom: 1px solid var(--border); color: var(--navy); font-size: 12px; font-weight: 700; }
-    .mobile-nav a.active { color: #a17c16; }
     .intro-inner { flex-wrap: wrap; gap: 12px 20px; }
     .intro-inner p { flex: 1 1 100%; order: 2; }
     .intro-label { order: 1; }

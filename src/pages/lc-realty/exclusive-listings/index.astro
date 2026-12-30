@@ -1,0 +1,356 @@
+
+---
+const properties = [
+  {
+    name: "Egg Harbor Self-Storage Development",
+    location: "Egg Harbor City, New Jersey",
+    type: "Development Opportunity",
+    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1200&q=85",
+    acreage: "9.01 Acres",
+    units: "763 Proposed Units",
+    size: "102,025 NRSF",
+    price: "$1,050,000",
+    href: "/lc-realty/exclusive-listings/egg-harbor-self-storage/",
+    featured: true,
+  },
+  {
+    name: "Waretown Self-Storage Development",
+    location: "Waretown, New Jersey",
+    type: "Development Opportunity",
+    image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=85",
+    acreage: "Development Site",
+    units: "636 Proposed Units",
+    size: "79,025 NRSF",
+    price: "$1,650,000",
+    href: "/lc-realty/exclusive-listings/egg-harbor-self-storage/",
+    featured: false,
+  },
+  {
+    name: "Williamstown Self-Storage Development",
+    location: "Williamstown, New Jersey",
+    type: "Development Opportunity",
+    image: "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=1200&q=85",
+    acreage: "7.9 Acres",
+    units: "381 Phase I Units",
+    size: "Approx. 50,200 RSF",
+    price: "Inquire for Details",
+    href: "/lc-realty/exclusive-listings/egg-harbor-self-storage/",
+    featured: false,
+  },
+];
+
+const highlights = [
+  "Self-storage investment sales",
+  "Development and land opportunities",
+  "Acquisitions and dispositions",
+  "Market insight and valuation guidance",
+];
+---
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Explore self-storage investment properties and development opportunities with LC Realty." />
+    <title>Exclusive Listings | LC Realty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="/lc-realty/" class="logo">
+          <img src="https://static.wixstatic.com/media/6d4f31_95a2b370c2514712865d7624316573ad~mv2.png" alt="LC Realty" />
+        </a>
+
+        <nav class="desktop-nav">
+          <a href="/lc-realty/">Home</a>
+          <a href="/lc-realty/#about">About Us</a>
+          <a href="/lc-realty/exclusive-listings/" class="active">Exclusive Listings</a>
+          <a href="/lc-realty/#transactions">Past Transactions</a>
+          <a href="/lc-realty/#contact">Contact</a>
+        </nav>
+
+        <a href="/lc-realty/#contact" class="header-cta">Speak With Our Team <span>↗</span></a>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="hero-image"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <span class="eyebrow">LC REALTY · PROPERTY PORTFOLIO</span>
+          <h1>Exclusive <em>Listings</em></h1>
+          <p>Strategic self-storage investment and development opportunities, backed by industry knowledge and personalized advisory.</p>
+          <div class="hero-line"></div>
+          <span class="hero-location">SELF-STORAGE INVESTMENT SALES & ADVISORY</span>
+        </div>
+      </section>
+
+      <section class="intro-section">
+        <div class="intro-label">
+          <span class="small-line"></span>
+          <span>PROPERTY OPPORTUNITIES</span>
+        </div>
+        <div class="intro-content">
+          <h2>Opportunities built around <em>informed decisions.</em></h2>
+          <div class="intro-copy">
+            <p>LC Realty specializes in self-storage investment sales, development opportunities, and advisory services. We work closely with owners, investors, and developers to help identify opportunities and navigate every stage of a transaction.</p>
+            <p>Explore a selection of property examples and opportunities below. Contact our team for additional information and current availability.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="listings-section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow burgundy">EXPLORE THE PORTFOLIO</span>
+            <h2>Featured <em>Properties</em></h2>
+          </div>
+          <span class="property-count">SELECTED PROPERTY EXAMPLES</span>
+        </div>
+
+        <div class="property-grid">
+          {properties.map((property, index) => (
+            <article class={`property-card ${property.featured ? "featured" : ""}`}>
+              <a href={property.href} class="property-image">
+                <img src={property.image} alt={property.name} />
+                <span class="property-type">{property.type}</span>
+                <span class="image-arrow">↗</span>
+              </a>
+              <div class="property-info">
+                <span class="property-location">⌖ &nbsp;{property.location}</span>
+                <h3>{property.name}</h3>
+                <div class="property-specs">
+                  <div>
+                    <span>LAND / SITE</span>
+                    <strong>{property.acreage}</strong>
+                  </div>
+                  <div>
+                    <span>UNIT COUNT</span>
+                    <strong>{property.units}</strong>
+                  </div>
+                  <div>
+                    <span>PROPERTY SIZE</span>
+                    <strong>{property.size}</strong>
+                  </div>
+                </div>
+                <div class="property-bottom">
+                  <div class="asking-price">
+                    <span>REFERENCE PRICE</span>
+                    <strong>{property.price}</strong>
+                  </div>
+                  <a href={property.href} class="view-property">View Details <span>↗</span></a>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+
+        <p class="disclaimer">Property information shown is for illustrative portfolio purposes and may include historical transactions or development examples. It should not be interpreted as confirmation of current availability. Contact LC Realty to verify property status, pricing, and details.</p>
+      </section>
+
+      <section class="advisory-section">
+        <div class="advisory-image">
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1400&q=85" alt="Commercial real estate development" />
+        </div>
+        <div class="advisory-content">
+          <span class="eyebrow light">BEYOND THE LISTING</span>
+          <h2>More than a transaction.<br /><em>A strategic partnership.</em></h2>
+          <p>Successful real estate decisions require more than finding a property. LC Realty brings specialized self-storage knowledge, market perspective, and hands-on guidance to each assignment.</p>
+          <ul>
+            {highlights.map((item) => (
+              <li><span>✓</span>{item}</li>
+            ))}
+          </ul>
+          <a href="/lc-realty/#contact" class="light-button">Discuss Your Objectives <span>↗</span></a>
+        </div>
+      </section>
+
+      <section class="contact-banner">
+        <div>
+          <span class="eyebrow">LET'S START A CONVERSATION</span>
+          <h2>Looking for your next <em>opportunity?</em></h2>
+          <p>Connect with LC Realty to discuss your investment goals, property, or development plans.</p>
+        </div>
+        <a href="/lc-realty/#contact" class="banner-button">Contact LC Realty <span>↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <img src="https://static.wixstatic.com/media/6d4f31_95a2b370c2514712865d7624316573ad~mv2.png" alt="LC Realty" />
+          <p>Specialized self-storage investment sales and advisory services.</p>
+        </div>
+        <div class="footer-links">
+          <span>EXPLORE</span>
+          <a href="/lc-realty/">Home</a>
+          <a href="/lc-realty/#about">About Us</a>
+          <a href="/lc-realty/exclusive-listings/">Exclusive Listings</a>
+          <a href="/lc-realty/#transactions">Past Transactions</a>
+        </div>
+        <div class="footer-contact">
+          <span>GET IN TOUCH</span>
+          <a href="tel:19083038661">(908) 303-8661</a>
+          <a href="mailto:linda@lcrealtyusa.com">linda@lcrealtyusa.com</a>
+          <a href="/lc-realty/#contact">Contact LC Realty ↗</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© {new Date().getFullYear()} LC Realty. All rights reserved.</span>
+        <span>SELF-STORAGE REAL ESTATE SPECIALISTS</span>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<style>
+  :global(*) { box-sizing: border-box; }
+  :global(html) { scroll-behavior: smooth; }
+  :global(body) { margin: 0; color: #29282a; background: #fff; font-family: "DM Sans", sans-serif; }
+  :global(a) { text-decoration: none; }
+  :global(a:hover), :global(a:visited) { text-decoration: none; }
+
+  .site-header { height: 94px; background: #fff; display: flex; align-items: center; position: relative; z-index: 5; border-bottom: 1px solid #eee9e7; }
+  .header-inner { width: min(1240px, calc(100% - 64px)); margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
+  .logo img { width: 150px; max-height: 66px; object-fit: contain; display: block; }
+  .desktop-nav { display: flex; align-items: center; gap: 30px; }
+  .desktop-nav a { color: #4c4849; font-size: 12px; font-weight: 600; transition: color .2s; }
+  .desktop-nav a:hover, .desktop-nav a.active { color: #702b3e; }
+  .header-cta { background: #702b3e; color: white; padding: 15px 19px; font-size: 11px; font-weight: 700; letter-spacing: .2px; white-space: nowrap; transition: background .2s; }
+  .header-cta:hover { background: #54202f; color: white; }
+
+  .page-hero { min-height: 460px; position: relative; display: flex; align-items: center; overflow: hidden; background: #29282a; }
+  .hero-image { position: absolute; inset: 0; background-image: url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2000&q=90"); background-size: cover; background-position: center 48%; opacity: .52; }
+  .hero-overlay { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(34,27,29,.94) 0%, rgba(45,32,36,.79) 52%, rgba(45,32,36,.2) 100%); }
+  .hero-content { width: min(1150px, calc(100% - 64px)); margin: auto; position: relative; color: white; padding: 90px 0; }
+  .eyebrow { display: block; font-size: 10px; letter-spacing: 2.3px; font-weight: 700; color: #d6b8bf; }
+  .hero-content h1 { font-family: "Playfair Display", serif; font-size: clamp(48px, 6vw, 76px); line-height: 1.08; font-weight: 500; margin: 23px 0 18px; }
+  h1 em, h2 em { color: #b98594; font-weight: 500; }
+  .hero-content p { max-width: 570px; font-size: 15px; line-height: 1.9; color: #eee7e8; }
+  .hero-line { width: 48px; height: 2px; background: #b98594; margin: 30px 0 17px; }
+  .hero-location { font-size: 9px; letter-spacing: 2px; color: #e2d3d7; font-weight: 600; }
+
+  .intro-section { width: min(1150px, calc(100% - 64px)); margin: auto; padding: 100px 0 88px; display: grid; grid-template-columns: .75fr 2fr; gap: 60px; border-bottom: 1px solid #eae5e3; }
+  .intro-label { display: flex; align-items: center; gap: 12px; color: #702b3e; font-size: 10px; letter-spacing: 1.8px; font-weight: 700; padding-top: 12px; }
+  .small-line { width: 28px; height: 1px; background: #702b3e; }
+  .intro-content { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+  h2 { font-family: "Playfair Display", serif; font-weight: 500; font-size: clamp(34px, 4vw, 47px); line-height: 1.2; margin: 0; }
+  .intro-content h2 em, .section-heading h2 em, .contact-banner h2 em { color: #702b3e; }
+  .intro-copy p { color: #716b6b; font-size: 13px; line-height: 1.95; margin: 0 0 15px; }
+
+  .listings-section { width: min(1150px, calc(100% - 64px)); margin: auto; padding: 90px 0 100px; }
+  .section-heading { display: flex; justify-content: space-between; align-items: end; margin-bottom: 42px; }
+  .burgundy { color: #702b3e; }
+  .section-heading h2 { margin-top: 13px; }
+  .property-count { color: #8b8382; font-size: 9px; letter-spacing: 1.5px; font-weight: 700; padding-bottom: 8px; }
+  .property-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; }
+  .property-card { border: 1px solid #e9e4e2; background: #fff; transition: box-shadow .25s, transform .25s; }
+  .property-card:hover { transform: translateY(-4px); box-shadow: 0 15px 35px rgba(45,30,34,.09); }
+  .property-card.featured { grid-column: span 2; display: grid; grid-template-columns: 1.1fr 1fr; }
+  .property-image { height: 245px; display: block; position: relative; overflow: hidden; background: #e9e5e2; }
+  .featured .property-image { height: 100%; min-height: 350px; }
+  .property-image img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s; }
+  .property-card:hover .property-image img { transform: scale(1.04); }
+  .property-type { position: absolute; top: 18px; left: 18px; background: #702b3e; color: white; padding: 9px 12px; font-size: 9px; letter-spacing: .8px; font-weight: 700; text-transform: uppercase; }
+  .image-arrow { position: absolute; bottom: 16px; right: 16px; width: 35px; height: 35px; background: white; color: #702b3e; display: grid; place-items: center; font-size: 17px; }
+  .property-info { padding: 27px; }
+  .featured .property-info { padding: 38px; display: flex; flex-direction: column; justify-content: center; }
+  .property-location { color: #8b8180; font-size: 10px; letter-spacing: .5px; }
+  .property-info h3 { font-family: "Playfair Display", serif; font-size: 24px; font-weight: 500; line-height: 1.3; margin: 13px 0 24px; color: #302b2c; }
+  .featured .property-info h3 { font-size: 30px; max-width: 400px; }
+  .property-specs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding: 19px 0; border-top: 1px solid #eee9e7; border-bottom: 1px solid #eee9e7; }
+  .property-specs div { display: flex; flex-direction: column; gap: 7px; }
+  .property-specs span, .asking-price span { color: #978d8c; font-size: 8px; letter-spacing: 1px; font-weight: 700; }
+  .property-specs strong { color: #393334; font-size: 11px; font-weight: 600; line-height: 1.4; }
+  .property-bottom { display: flex; align-items: end; justify-content: space-between; gap: 15px; padding-top: 22px; }
+  .asking-price { display: flex; flex-direction: column; gap: 7px; }
+  .asking-price strong { color: #702b3e; font-family: "Playfair Display", serif; font-size: 21px; font-weight: 600; }
+  .view-property { color: #702b3e; font-size: 10px; font-weight: 700; white-space: nowrap; border-bottom: 1px solid #cdb7bd; padding-bottom: 6px; }
+  .view-property span { margin-left: 8px; }
+  .view-property:hover { color: #3f1825; }
+  .disclaimer { color: #948b89; font-size: 10px; line-height: 1.8; max-width: 850px; margin: 27px 0 0; }
+
+  .advisory-section { display: grid; grid-template-columns: 1fr 1fr; background: #29282a; color: white; }
+  .advisory-image { min-height: 560px; }
+  .advisory-image img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .advisory-content { padding: 90px clamp(35px, 7vw, 100px); align-self: center; }
+  .advisory-content h2 { font-size: clamp(34px, 4vw, 45px); margin: 20px 0; }
+  .advisory-content p { color: #d0c9ca; font-size: 13px; line-height: 1.9; max-width: 480px; }
+  .advisory-content ul { list-style: none; padding: 10px 0 22px; margin: 0; }
+  .advisory-content li { font-size: 12px; color: #eee8e9; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,.12); }
+  .advisory-content li span { color: #c28c9b; margin-right: 12px; }
+  .light-button { display: inline-block; background: #fff; color: #702b3e; padding: 16px 20px; margin-top: 10px; font-size: 10px; font-weight: 700; }
+  .light-button span { margin-left: 18px; }
+  .light-button:hover { background: #eee5e7; color: #54202f; }
+
+  .contact-banner { width: min(1150px, calc(100% - 64px)); margin: auto; padding: 90px 0; display: flex; align-items: center; justify-content: space-between; gap: 40px; }
+  .contact-banner .eyebrow { color: #702b3e; }
+  .contact-banner h2 { margin: 16px 0 12px; }
+  .contact-banner p { color: #716b6b; font-size: 13px; line-height: 1.8; }
+  .banner-button { background: #702b3e; color: white; padding: 19px 25px; font-size: 11px; font-weight: 700; white-space: nowrap; }
+  .banner-button span { margin-left: 22px; }
+  .banner-button:hover { background: #54202f; color: white; }
+
+  .site-footer { background: #242224; color: white; padding: 65px max(32px, calc((100% - 1150px) / 2)) 0; }
+  .footer-main { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 70px; padding-bottom: 55px; }
+  .footer-brand img { width: 145px; max-height: 70px; object-fit: contain; filter: brightness(0) invert(1); }
+  .footer-brand p { color: #bdb5b6; font-size: 12px; line-height: 1.8; max-width: 260px; margin-top: 20px; }
+  .footer-links, .footer-contact { display: flex; flex-direction: column; gap: 14px; }
+  .footer-links span, .footer-contact span { color: #c28c9b; font-size: 9px; letter-spacing: 1.8px; font-weight: 700; margin-bottom: 8px; }
+  .footer-links a, .footer-contact a { color: #d2cbcc; font-size: 11px; }
+  .footer-links a:hover, .footer-contact a:hover { color: white; }
+  .footer-bottom { border-top: 1px solid rgba(255,255,255,.13); padding: 22px 0; display: flex; justify-content: space-between; gap: 20px; color: #a59c9e; font-size: 9px; letter-spacing: .6px; }
+
+  @media (max-width: 900px) {
+    .desktop-nav { gap: 15px; }
+    .desktop-nav a { font-size: 10px; }
+    .header-cta { display: none; }
+    .intro-section { grid-template-columns: 1fr; gap: 25px; padding: 70px 0; }
+    .intro-content { gap: 35px; }
+    .advisory-content { padding: 60px 40px; }
+  }
+
+  @media (max-width: 650px) {
+    .site-header { height: 75px; }
+    .header-inner { width: calc(100% - 36px); }
+    .logo img { width: 125px; }
+    .desktop-nav { gap: 12px; overflow-x: auto; }
+    .desktop-nav a { font-size: 9px; white-space: nowrap; }
+    .desktop-nav a:nth-child(4), .desktop-nav a:nth-child(5) { display: none; }
+    .page-hero { min-height: 390px; }
+    .hero-content { width: calc(100% - 40px); padding: 65px 0; }
+    .hero-content h1 { font-size: 49px; }
+    .hero-content p { font-size: 13px; }
+    .intro-section, .listings-section, .contact-banner { width: calc(100% - 40px); }
+    .intro-section { padding: 60px 0; }
+    .intro-content { grid-template-columns: 1fr; gap: 20px; }
+    .intro-content h2 { font-size: 36px; }
+    .listings-section { padding: 65px 0; }
+    .section-heading { display: block; }
+    .property-count { display: block; margin-top: 15px; }
+    .property-grid { grid-template-columns: 1fr; gap: 22px; }
+    .property-card.featured { grid-column: auto; display: block; }
+    .featured .property-image { min-height: 0; height: 230px; }
+    .featured .property-info { padding: 25px; }
+    .featured .property-info h3 { font-size: 25px; }
+    .property-info { padding: 23px; }
+    .property-info h3 { font-size: 22px; }
+    .property-specs { gap: 8px; }
+    .property-specs strong { font-size: 10px; }
+    .property-bottom { align-items: center; }
+    .advisory-section { grid-template-columns: 1fr; }
+    .advisory-image { min-height: 260px; height: 260px; }
+    .advisory-content { padding: 55px 25px; }
+    .contact-banner { display: block; padding: 65px 0; }
+    .banner-button { display: inline-block; margin-top: 20px; }
+    .site-footer { padding: 50px 25px 0; }
+    .footer-main { grid-template-columns: 1fr 1fr; gap: 40px 25px; }
+    .footer-brand { grid-column: span 2; }
+    .footer-bottom { flex-direction: column; line-height: 1.6; }
+  }
+</style>
